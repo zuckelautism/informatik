@@ -6,7 +6,7 @@ const campusErgaenzungen=[
   "city": "Überregional",
   "title": "Apple Store Black Friday Event · 27.–30.11.2026",
   "link": "https://www.apple.com/de/shop/gifts/black-friday-event",
-  "note": "Apple nennt den Aktionszeitraum 27.–30.11.2026 und eine Gift Card bis 240 € je nach qualifiziertem Produkt. Aktion läuft vom 27.–30.11.2026. Gift-Card-Höhe und qualifizierte Produkte unterscheiden sich; Bedingungen vor Kauf prüfen.",
+  "note": "Abgelaufene Aktion: Apple bestätigte den Zeitraum 27.–30.11.2026 mit einer Gift Card bis 240 € für qualifizierte Produkte. Am 01.12.2026 führt der Aktionslink zum regulären Store; kein aktuelles Angebot. Eintrag dient nur als Verlauf.",
   "topic": "Technik",
   "kind": "Befristete Aktion"
 },
