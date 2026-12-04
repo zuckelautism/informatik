@@ -16,7 +16,7 @@ const campusErgaenzungen=[
   "city": "Überregional",
   "title": "VRR · Deutschlandsemesterticket 2026/27",
   "link": "https://www.vrr.de/tickets-tarife/deutschlandticket/semesterticket/",
-  "note": "Der VRR nennt 32,41 € pro Monat im Wintersemester 2026/27 und 34,06 € im Sommersemester 2027. Die DB bestätigt, dass die Deutschlandticket-Preisanpassung zum 01.01.2027 diese beiden Semester nicht betrifft. Nur über teilnehmende Hochschulen erhältlich. Teilnahme und Semesterbeitrag dort prüfen."
+  "note": "Der VRR nennt 37,80 € pro Monat für das Deutschlandsemesterticket im Wintersemester 2026/27. Davon getrennt: VRR-Semesterticket 32,41 € im WiSe 2026/27 und 34,06 € im SoSe 2027; NRW-Semesterticket 44,31 € bzw. 46,46 €. Die Hochschule entscheidet, welches Ticket gilt; Ausgabe nur über teilnehmende Hochschulen. Das reguläre DB-Deutschlandticket kostet laut DB 63 € bis 31.12.2026 und 66,80 € ab 01.01.2027; diesen Regelpreis nicht mit dem Semesterticket verwechseln."
 },
 {
     "id": "2026-11-11|Handys|Nothing Phone (4a)",
