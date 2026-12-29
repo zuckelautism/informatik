@@ -3983,8 +3983,203 @@ const campusErgaenzungen=[
     "topic": "Freizeit",
     "kind": "Abo-Bedingungen"
   }
+,
+{
+  "id": "2026-12-29|Handys|OnePlus 13R",
+  "category": "Handys",
+  "city": "Überregional",
+  "title": "OnePlus 13R",
+  "link": "https://www.oneplus.com/de/oneplus-13r",
+  "note": "Android-Smartphone. OnePlus meldet für Deutschland auf der Produktseite derzeit keine Kaufverfügbarkeit. Technische Daten und Gebrauchtangebote separat prüfen.",
+  "deviceType": "Smartphone",
+  "ecosystems": [
+    "android"
+  ]
+},
+{
+  "id": "2026-12-29|Tablets|Lenovo Yoga Tab Plus",
+  "category": "Tablets",
+  "city": "Überregional",
+  "title": "Lenovo Yoga Tab Plus",
+  "link": "https://www.lenovo.com/de/de/p/tablets/android-tablets/yoga-tab-series/lenovo-yoga-tab-plus/eubndlyoga4",
+  "note": "Android-Tablet mit 12,7-Zoll-Display. Lenovo nennt für dieses Bundle 16 GB RAM und 256 GB Speicher. Stift und Tastatur vor Kauf mit dem Bundle abgleichen.",
+  "deviceType": "Tablet",
+  "ecosystems": [
+    "android"
+  ]
+},
+{
+  "id": "2026-12-29|Smart-Gadgets|Garmin Forerunner 265",
+  "category": "Smart-Gadgets",
+  "city": "Überregional",
+  "title": "Garmin Forerunner 265",
+  "link": "https://www.garmin.com/de-DE/p/886785/",
+  "note": "Laufuhr mit AMOLED-Display und Trainingsfunktionen. Kopplung, Zubehör und Modellvariante bei Garmin prüfen.",
+  "deviceType": "Sportuhr",
+  "ecosystems": [
+    "apple",
+    "android"
+  ]
+},
+{
+  "id": "2026-12-29|Wohnen|Studierendenwerk Heidelberg · Gustav-Radbruch-Haus",
+  "category": "Wohnen",
+  "city": "Heidelberg",
+  "title": "Studierendenwerk Heidelberg · Gustav-Radbruch-Haus",
+  "link": "https://www.stw.uni-heidelberg.de/wohnen/wohnheime/gustav-radbruch-haus/",
+  "note": "Wohnheim am Heumarkt 3 in Heidelberg. Zimmerarten, Mietbedingungen und Bewerbung beim Studierendenwerk prüfen."
+},
+{
+  "id": "2026-12-29|Autos|Hyundai INSTER",
+  "category": "Autos",
+  "city": "Überregional",
+  "title": "Hyundai INSTER",
+  "link": "https://www.hyundai.com/de/de/modelle/inster.html",
+  "note": "Elektrischer Kleinwagen. Batterie, Ausstattung und Reichweite der jeweiligen Variante beim Hersteller vergleichen.",
+  "segment": "Neuwagen"
+},
+{
+  "id": "2026-12-29|Fahrschulen|Fahrschule Rehel · Klasse B",
+  "category": "Fahrschulen",
+  "city": "Heidelberg",
+  "title": "Fahrschule Rehel · Klasse B",
+  "link": "https://rehel-fahrschule.de/fuehrerschein-klasse-b-heidelberg.html",
+  "note": "Der Anbieter beschreibt Klasse B in Schalt- und Automatikfahrzeugen. Gesamtkosten und Unterrichtstermine direkt erfragen."
+},
+{
+  "id": "2026-12-29|Studienstart|SLUB Dresden · Wissensbar",
+  "category": "Studienstart",
+  "city": "Dresden",
+  "title": "SLUB Dresden · Wissensbar",
+  "link": "https://www.slub-dresden.de/forschen/beratung-und-kurse/beratung-in-der-wissensbar",
+  "note": "Beratung zu Literaturrecherche und wissenschaftlichem Arbeiten. Themen und aktuelle Termine bei der SLUB prüfen."
+},
+{
+  "id": "2026-12-29|Vorteile|Adobe · Creative Cloud für Studierende",
+  "category": "Vorteile",
+  "city": "Überregional",
+  "title": "Adobe · Creative Cloud für Studierende",
+  "link": "https://www.adobe.com/de/education/students.html",
+  "note": "Adobe beschreibt Bildungsangebote für berechtigte Studierende. Nachweis, Laufzeit und Folgekosten vor Abschluss prüfen.",
+  "topic": "Studium & Software",
+  "kind": "Bildungszugang"
+},
+{
+  "id": "2026-12-29|Aktivitäten|Schloss Heidelberg · Besuch",
+  "category": "Aktivitäten",
+  "city": "Heidelberg",
+  "title": "Schloss Heidelberg · Besuch",
+  "link": "https://www.schloss-heidelberg.de/besuchsinformation/oeffnungszeiten/",
+  "note": "Schlossanlage und Innenräume besuchen. Öffnungszeiten, Einlass und Führungen bei der Schlösserverwaltung prüfen.",
+  "activity": "Kultur"
+},
+{
+  "id": "2026-12-29|ÖPNV & Pendeln|VRN · Deutschland-Ticket Semester",
+  "category": "ÖPNV & Pendeln",
+  "city": "Überregional",
+  "title": "VRN · Deutschland-Ticket Semester",
+  "link": "https://www.vrn.de/news/artikel/00900/index.html",
+  "note": "Solidarmodell für Studierende an Hochschulen mit VRN-Vereinbarung. Der VRN nennt beteiligte Standorte in Kaiserslautern und Pirmasens. Teilnahme und aktuellen Semesterbeitrag bei der Hochschule prüfen."
+},
+{
+  "id": "2026-12-29|Reiseideen|Technikmuseum Speyer ab Heidelberg",
+  "category": "Reiseideen",
+  "city": "Heidelberg",
+  "title": "Technikmuseum Speyer ab Heidelberg",
+  "link": "https://www.speyer.technik-museum.de/de/besuchen/besuch-planen/",
+  "note": "Tagesausflug zum Technikmuseum. Zielbudget ist ein Planungswert. Fahrpreis, Eintritt und Öffnung vorab prüfen.",
+  "segment": "Tagesausflug",
+  "tripCap": 55,
+  "plan": [
+    "Verbindung von Heidelberg nach Speyer Hbf und Rückfahrt im Fahrplan prüfen.",
+    "Laut Museum fährt ab Speyer Hbf die Buslinie 561 zur Haltestelle Technik-Museum. Aktuelle Abfahrten prüfen.",
+    "Ausstellungen besuchen, Verpflegung einplanen und rechtzeitig zur Rückfahrt aufbrechen."
+  ]
+},
+{
+  "id": "2026-12-29|Unterkünfte|DJH Jugendherberge Heidelberg International",
+  "category": "Unterkünfte",
+  "city": "Heidelberg",
+  "title": "DJH Jugendherberge Heidelberg International",
+  "link": "https://www.jugendherberge.de/jugendherbergen/heidelberg/",
+  "note": "Jugendherberge in Heidelberg. Mitgliedschaft, Zimmerart, Gesamtpreis und freie Plätze beim Betreiber prüfen.",
+  "segment": "Jugendherberge"
+},
+{
+  "id": "2026-12-29|Studium|Universität Tübingen · Soziologie (B.A., Hauptfach)",
+  "category": "Studium",
+  "city": "Tübingen",
+  "title": "Universität Tübingen · Soziologie (B.A., Hauptfach)",
+  "link": "https://uni-tuebingen.de/studium/studienangebot/verzeichnis-der-studiengaenge/detail/course/soziologie-bachelor-hauptfach/",
+  "note": "Bachelorstudium mit soziologischen Theorien und empirischen Methoden. Zugang, Fristen und Kombinationsmöglichkeiten im Studiengangsverzeichnis prüfen.",
+  "topic": "Soziologie",
+  "field": "gesellschaft"
+},
+{
+  "id": "2026-12-29|Ausbildung|BERUFENET · Kaufleute für Digitalisierungsmanagement",
+  "category": "Ausbildung",
+  "city": "Überregional",
+  "title": "BERUFENET · Kaufleute für Digitalisierungsmanagement",
+  "link": "https://web.arbeitsagentur.de/berufenet/beruf/133555",
+  "note": "Berufsprofil der Bundesagentur für Arbeit zur dualen Ausbildung. Konkrete Ausbildungsstellen und Fristen separat in der Jobsuche prüfen.",
+  "topic": "Wirtschaft"
+}
 ];
 const campusNeueFotos={
+
+  "OnePlus 13R": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/OnePlus_13R_front.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:OnePlus_13R_front.jpg",
+    "credit": "Maksdroider · CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "place": false
+  },
+  "Garmin Forerunner 265": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Forerunner_265.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Forerunner_265.jpg",
+    "credit": "3r1ccc · CC0",
+    "place": false
+  },
+  "Studierendenwerk Heidelberg · Gustav-Radbruch-Haus": {
+    "url": "https://www.stw.uni-heidelberg.de/wp-content/uploads/2025/05/gustavhaus_aussen.jpg",
+    "source": "https://www.stw.uni-heidelberg.de/wohnen/wohnheime/gustav-radbruch-haus/",
+    "credit": "Studierendenwerk Heidelberg · Außenansicht",
+    "place": true
+  },
+  "Hyundai INSTER": {
+    "url": "https://dmassets.hyundai.com/is/image/hyundaiautoever/Hyundai_INSTER_Evo_Tactical_BS_front-static_300dpi_high?wid=480",
+    "source": "https://www.hyundai.com/de/de/modelle/inster.html",
+    "credit": "Hyundai · Modellreihe",
+    "place": false
+  },
+  "Fahrschule Rehel · Klasse B": {
+    "url": "https://rehel-fahrschule.de/img/u-b-quer.webp",
+    "source": "https://rehel-fahrschule.de/fuehrerschein-klasse-b-heidelberg.html",
+    "credit": "Fahrschule Rehel · Schulungsauto",
+    "place": false
+  },
+  "SLUB Dresden · Wissensbar": {
+    "url": "https://www.slub-dresden.de/fileadmin/_processed_/b/a/csm_wissensbar02_b3e88a1839.jpg",
+    "source": "https://www.slub-dresden.de/forschen/beratung-und-kurse/beratung-in-der-wissensbar",
+    "credit": "SLUB Dresden · Wissensbar",
+    "place": false
+  },
+  "Schloss Heidelberg · Besuch": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Heidelberg_Schloss_Ottheinrichsbau_20240331_102201.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Heidelberg_Schloss_Ottheinrichsbau_20240331_102201.jpg",
+    "credit": "Rigorius · Schloss Heidelberg 2024 · CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "place": true
+  },
+  "Technikmuseum Speyer ab Heidelberg": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Technikmuseum_Speyer.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Technikmuseum_Speyer.jpg",
+    "credit": "Ulrich Klumpp · Technikmuseum Speyer · CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "place": true
+  }
+,
+
   "iPhone 16": {
     "url": "https://www.apple.com/newsroom/images/2024/09/apple-introduces-iphone-16-and-iphone-16-plus/article/Apple-iPhone-16-lineup-240909_big.jpg.large.jpg",
     "source": "https://www.apple.com/newsroom/2024/09/apple-introduces-iphone-16-and-iphone-16-plus/",
