@@ -4123,7 +4123,23 @@ const campusErgaenzungen=[
   "link": "https://web.arbeitsagentur.de/berufenet/beruf/133555",
   "note": "Berufsprofil der Bundesagentur für Arbeit zur dualen Ausbildung. Konkrete Ausbildungsstellen und Fristen separat in der Jobsuche prüfen.",
   "topic": "Wirtschaft"
-}
+},
+{"id":"2026-12-30|Handys|Samsung Galaxy A56 5G","category":"Handys","city":"Überregional","title":"Samsung Galaxy A56 5G","link":"https://www.samsung.com/de/smartphones/galaxy-a/galaxy-a56-5g-awesome-lightgray-128gb-sm-a566bzaaeub/","note":"Android-Smartphone mit 6,7-Zoll-Display und 128-GB-Variante. Preise und Verfügbarkeit beim Hersteller prüfen.","deviceType":"Smartphone","ecosystems":["android","galaxy"]},
+{"id":"2026-12-30|Tablets|iPad mini (A17 Pro)","category":"Tablets","city":"Überregional","title":"iPad mini (A17 Pro)","link":"https://support.apple.com/de-de/121456","note":"Kompaktes 8,3-Zoll-Tablet. Unterstützt Apple Pencil Pro und Apple Pencil USB-C. Speicher und Zubehör beim Kauf wählen.","deviceType":"Tablet","ecosystems":["apple"]},
+{"id":"2026-12-30|Smart-Gadgets|Garmin vívoactive 6","category":"Smart-Gadgets","city":"Überregional","title":"Garmin vívoactive 6","link":"https://www.garmin.com/en-US/newsroom/press-release/wearables-health/meet-vivoactive-6-the-latest-health-and-fitness-smartwatch-from-garmin/","note":"Fitness-Smartwatch mit AMOLED und Sportprofilen. Garmin nennt bis zu 11 Tage im Smartwatch-Modus unter seinen Testbedingungen.","deviceType":"Smartwatch","ecosystems":["apple","android"]},
+{"id":"2026-12-30|Wohnen|Studierendenwerk Heidelberg · Comeniushaus","category":"Wohnen","city":"Heidelberg","title":"Studierendenwerk Heidelberg · Comeniushaus","link":"https://www.stw.uni-heidelberg.de/wohnen/wohnheime/comeniushaus/","note":"Wohnheim in der Humboldtstraße 19–21 mit WG-Zimmern und Apartments. Bewerbungsbedingungen und freie Zimmer beim Studierendenwerk prüfen."},
+{"id":"2026-12-30|Autos|Hyundai IONIQ 3","category":"Autos","city":"Überregional","title":"Hyundai IONIQ 3","link":"https://www.hyundai.com/de/de/modelle/ioniq-3.html","note":"Elektroauto mit unterschiedlichen Batterievarianten. Ausstattung und Reichweite der gewählten Variante beim Hersteller prüfen.","segment":"Neuwagen"},
+{"id":"2026-12-30|Fahrschulen|Eder Fahrschule · Klasse B","category":"Fahrschulen","city":"Tübingen","title":"Eder Fahrschule · Klasse B","link":"https://www.eder-fahrschule.de/klasse-b.html","note":"Der Anbieter beschreibt die Ausbildung für Klasse B. Grundbetrag, Fahrstunden und Prüfungskosten vor Anmeldung individuell erfragen."},
+{"id":"2026-12-30|Studienstart|Universität Tübingen · Schnupperstudium","category":"Studienstart","city":"Tübingen","title":"Universität Tübingen · Schnupperstudium","link":"https://uni-tuebingen.de/studium/studieninteresse/angebote-fuer-studieninteressierte/schnupperstudium/","note":"Ausgewählte Lehrveranstaltungen stehen während der Vorlesungszeit auch Schülern offen. Die Universität bietet auch Aufzeichnungen an."},
+{"id":"2026-12-30|Vorteile|Studienstarthilfe · Deutsches Studierendenwerk","category":"Vorteile","city":"Überregional","title":"Studienstarthilfe · Deutsches Studierendenwerk","link":"https://www.studierendenwerke.de/themen/finanzierungsmoeglichkeiten/studienstarthilfe","note":"Einmaliger Zuschuss für berechtigte Studienanfänger aus einkommensschwachen Haushalten. Voraussetzungen und Antragsfrist beim Studierendenwerk prüfen.","topic":"Studienfinanzierung","kind":"Zuschuss"},
+{"id":"2026-12-30|Aktivitäten|Museum Alte Kulturen · Schloss Hohentübingen","category":"Aktivitäten","city":"Tübingen","title":"Museum Alte Kulturen · Schloss Hohentübingen","link":"https://www.unimuseum.uni-tuebingen.de/de/schloss-hohentuebingen/museum-alte-kulturen","note":"Archäologische und kulturwissenschaftliche Sammlungen der Universität. Öffnungszeiten, Eintritt und Sonderhinweise vor dem Besuch prüfen.","activity":"Kultur"},
+{"id":"2026-12-30|ÖPNV & Pendeln|naldo · Semesterticket","category":"ÖPNV & Pendeln","city":"Tübingen","title":"naldo · Semesterticket","link":"https://www.naldo.de/tickets/studierende/semesterticket/","note":"Persönliches Semesterticket für Studierende teilnehmender Hochschulen. Nachweise, Geltungsbereich und Semesterpreis beim naldo prüfen."},
+{"id":"2026-12-30|Reiseideen|Museum Alte Kulturen · Tagesausflug ab Stuttgart","category":"Reiseideen","city":"Tübingen","title":"Museum Alte Kulturen · Tagesausflug ab Stuttgart","link":"https://www.unimuseum.uni-tuebingen.de/de/schloss-hohentuebingen","note":"Tagesplan mit Bahn und Fußweg. Das Zielbudget ist ein eigener Planungswert. Fahrpreis, Eintritt und Öffnung vorab prüfen.","segment":"Tagesausflug","tripCap":45,"plan":["Hin- und Rückfahrt Stuttgart–Tübingen bei bahn.de prüfen und Budget festlegen.","Vom Hauptbahnhof über die Neckarbrücke und die Altstadt zur Burgsteige gehen.","Museum Alte Kulturen besuchen, Pause in der Altstadt machen und Rückfahrt antreten."]},
+{"id":"2026-12-30|Unterkünfte|DJH Jugendherberge Tübingen","category":"Unterkünfte","city":"Tübingen","title":"DJH Jugendherberge Tübingen","link":"https://www.jugendherberge.de/jugendherbergen/tuebingen/","note":"Jugendherberge in der Hermann-Kurz-Straße 4. Mitgliedschaft, Zimmerart, Gesamtpreis und freie Plätze beim Betreiber prüfen.","segment":"Jugendherberge"},
+{"id":"2026-12-30|Studium|Universität Tübingen · Allgemeine Rhetorik (Bachelor, Hauptfach)","category":"Studium","city":"Tübingen","title":"Universität Tübingen · Allgemeine Rhetorik (Bachelor, Hauptfach)","link":"https://uni-tuebingen.de/studium/studienangebot/verzeichnis-der-studiengaenge/detail/course/allgemeine-rhetorik-bachelor-hauptfach/","note":"Sechs Semester Regelstudienzeit, ein Kombinationsfach ist erforderlich. Das Fach verbindet Rhetoriktheorie und Kommunikationspraxis. Bewerbung bei der Universität prüfen.","topic":"Rhetorik","field":"gesellschaft"},
+{"id":"2026-12-30|Studium|Universität Heidelberg · Ägyptologie (Bachelor 50 %)","category":"Studium","city":"Heidelberg","title":"Universität Heidelberg · Ägyptologie (Bachelor 50 %)","link":"https://www.uni-heidelberg.de/de/studium/alle-studienfaecher/aegyptologie/aegyptologie-bachelor-50","note":"Kombinationsfach mit Sprache, Geschichte und Kultur des alten Ägyptens. Voraussetzungen und Bewerbungsverfahren im Studiengangsverzeichnis prüfen.","topic":"Ägyptologie","field":"kultur"},
+{"id":"2026-12-30|Ausbildung|BERUFENET · Mediengestalter/in Bild und Ton","category":"Ausbildung","city":"Überregional","title":"BERUFENET · Mediengestalter/in Bild und Ton","link":"https://web.arbeitsagentur.de/berufenet/beruf/steckbrief/8533","note":"Berufsprofil der Bundesagentur für Arbeit zur dualen Ausbildung. Für konkrete Stellen und Fristen die Ausbildungsplatzsuche nutzen.","topic":"Medien"},
+{"id":"2026-12-30|Vorteile|Trier · Kultursemesterticket Di-Mi-Do","category":"Vorteile","city":"Trier","title":"Trier · Kultursemesterticket Di-Mi-Do","link":"https://www.studierendenwerke.de/beitrag/studierendenwerk-trier-roemerbauten-werden-teil-des-kultursemestertickets-di-mi-do","note":"Laut Deutschem Studierendenwerk umfasst das Angebot seit WiSe 2026/27 auch Porta Nigra, Kaiserthermen, Amphitheater und Thermen am Viehmarkt. Teilnahme und Tage beim Studiwerk prüfen.","topic":"Kultur","kind":"Hochschulzugang"}
 ];
 const campusNeueFotos={
 
@@ -4904,5 +4920,48 @@ Object.assign(campusNeueFotos, {
     "source": "https://www.skoda-auto.de/promotions/promotion-detail/elroq",
     "credit": "Modellreihe · Škoda",
     "place": false
+  },
+
+  "Samsung Galaxy A56 5G": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Samsung_Galaxy_A56_5G_2025_(1).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_A56_5G_2025_(1).jpg",
+    "credit": "Captainmorlypogi1959 · Wikimedia Commons",
+    "place": false,
+    "license": "CC BY-SA 4.0"
+  },
+  "iPad mini (A17 Pro)": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/IPad_Mini_7_(November_1%2C_2024).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:IPad_Mini_7_(November_1%2C_2024).jpg",
+    "credit": "メイド理世 · Wikimedia Commons",
+    "place": false,
+    "license": "CC BY-SA 4.0"
+  },
+  "Studierendenwerk Heidelberg · Comeniushaus": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Comeniushaus_(Heidelberg)_(3).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Comeniushaus_(Heidelberg)_(3).jpg",
+    "credit": "Immanuel Giel · Wikimedia Commons · CC0",
+    "place": true
+  },
+  "Hyundai IONIQ 3": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Hyundai_Ioniq_3_IMG_9405.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_3_IMG_9405.jpg",
+    "credit": "Alexander Migl · Wikimedia Commons",
+    "place": false,
+    "license": "CC BY-SA 4.0"
+  },
+  "Museum Alte Kulturen · Schloss Hohentübingen": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Schloss_Hohent%C3%BCbingen.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Schloss_Hohent%C3%BCbingen.jpg",
+    "credit": "Benjamin.nagel · Schlossansicht",
+    "place": true,
+    "license": "CC BY-SA 3.0"
+  },
+  "Museum Alte Kulturen · Tagesausflug ab Stuttgart": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Schloss_Hohent%C3%BCbingen.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Schloss_Hohent%C3%BCbingen.jpg",
+    "credit": "Benjamin.nagel · Schlossansicht",
+    "place": true,
+    "license": "CC BY-SA 3.0"
   }
+
 });
