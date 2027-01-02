@@ -4168,7 +4168,146 @@ const campusErgaenzungen=[
 {"id":"2027-01-01|Unterkünfte|DJH Jugendherberge Hamburg Stintfang","category":"Unterkünfte","city":"Hamburg","title":"DJH Jugendherberge Hamburg Stintfang","link":"https://www.jugendherberge.de/jugendherbergen/hamburg-stintfang/","note":"Jugendherberge auf dem Stintfang mit Blick auf den Hafen. Buchung, Mitgliedschaft, Preise und freie Betten beim Betreiber prüfen.","segment":"Jugendherberge"},
 {"id":"2027-01-01|Studium|Universität Heidelberg · Japanologie (Bachelor 25 %)","category":"Studium","city":"Heidelberg","title":"Universität Heidelberg · Japanologie (Bachelor 25 %)","link":"https://www.uni-heidelberg.de/de/studium/alle-studienfaecher/japanologie/japanologie-bachelor-25","note":"Begleitfach mit Sprache, Kultur und Geschichte Japans. Laut Universität nur in Kombination mit dem Bachelor Ostasienwissenschaften; Zugang im Studienportal prüfen.","topic":"Japanologie","field":"kultur"},
 {"id":"2027-01-01|Ausbildung|BERUFENET · Fachangestellte für Medien- und Informationsdienste","category":"Ausbildung","city":"Überregional","title":"BERUFENET · Fachangestellte für Medien- und Informationsdienste","link":"https://rest.arbeitsagentur.de/infosysbub/berufepool-rest/ct/v1/steckbriefe/15180.pdf","note":"Duale Ausbildung zum Beschaffen, Erschließen und Bereitstellen von Informationen. Fachrichtungen und konkrete Ausbildungsstellen bei der Arbeitsagentur prüfen.","topic":"Medien und Information"},
-{"id":"2027-01-01|ÖPNV & Pendeln|hvv · Deutschlandticket","category":"ÖPNV & Pendeln","city":"Hamburg","title":"hvv · Deutschlandticket","link":"https://www.hvv.de/de/hvv-deutschlandticket","note":"Der hvv nennt ab 01.01.2027 bundesweit 66,80 € pro Monat im Abo. Kündigungsfrist und Geltungsbereich vor Bestellung prüfen; Fernverkehr ist gewöhnlich ausgeschlossen."}
+{"id":"2027-01-01|ÖPNV & Pendeln|hvv · Deutschlandticket","category":"ÖPNV & Pendeln","city":"Hamburg","title":"hvv · Deutschlandticket","link":"https://www.hvv.de/de/hvv-deutschlandticket","note":"Der hvv nennt ab 01.01.2027 bundesweit 66,80 € pro Monat im Abo. Kündigungsfrist und Geltungsbereich vor Bestellung prüfen; Fernverkehr ist gewöhnlich ausgeschlossen."},
+{
+  "id": "2027-01-02|Handys|Xiaomi Redmi Note 14 Pro 5G",
+  "category": "Handys",
+  "city": "Überregional",
+  "title": "Xiaomi Redmi Note 14 Pro 5G",
+  "link": "https://www.mi.com/de/product/redmi-note-14-pro-5g/specs/",
+  "note": "Android-Smartphone mit 6,67-Zoll-AMOLED und 200-MP-Hauptkamera mit OIS. Varianten und Lieferumfang beim Hersteller prüfen.",
+  "deviceType": "Smartphone",
+  "ecosystems": [
+    "android"
+  ]
+},
+{
+  "id": "2027-01-02|Tablets|Lenovo Tab M11",
+  "category": "Tablets",
+  "city": "Überregional",
+  "title": "Lenovo Tab M11",
+  "link": "https://psref.lenovo.com/product/Lenovo%20Tablets/Tab_M11?tab=spec",
+  "note": "Android-Tablet mit 11-Zoll-Display und optionalem Eingabestift. Speicher und Stiftumfang variieren je nach Modell.",
+  "deviceType": "Tablet",
+  "ecosystems": [
+    "android"
+  ]
+},
+{
+  "id": "2027-01-02|Smart-Gadgets|Sony WH-CH720N",
+  "category": "Smart-Gadgets",
+  "city": "Überregional",
+  "title": "Sony WH-CH720N",
+  "link": "https://www.sony.de/store/product/whch720nb.ce7/WH-CH720N-Kabellose-Kopfh%C3%B6rer-mit-Noise-Cancelling",
+  "note": "Kabellose Bluetooth-Kopfhörer mit aktiver Geräuschunterdrückung. Akkulaufzeit hängt von den Einstellungen ab.",
+  "deviceType": "Kopfhörer",
+  "ecosystems": [
+    "apple",
+    "android"
+  ]
+},
+{
+  "id": "2027-01-02|Wohnen|Studierendenwerk Aachen · Türme Rütscher Straße",
+  "category": "Wohnen",
+  "city": "Aachen",
+  "title": "Studierendenwerk Aachen · Türme Rütscher Straße",
+  "link": "https://www.studierendenwerk-aachen.de/wohnheim/aachen-ruetscher-strasse-121-155-165-175/",
+  "note": "Wohnanlage mit Einzelzimmern, WG-Zimmern und Apartments. Bewerbung, aktuelle Miete und freie Plätze beim Studierendenwerk prüfen."
+},
+{
+  "id": "2027-01-02|Autos|Škoda Karoq",
+  "category": "Autos",
+  "city": "Überregional",
+  "title": "Škoda Karoq",
+  "link": "https://www.skoda-auto.de/modelle/karoq/karoq",
+  "note": "Kompakt-SUV. Motorisierung und Ausstattung beim Hersteller vergleichen. Keine privaten Mitarbeiterkonditionen erfasst.",
+  "segment": "Neuwagen"
+},
+{
+  "id": "2027-01-02|Fahrschulen|Fahrschule Ukena",
+  "category": "Fahrschulen",
+  "city": "Jena",
+  "title": "Fahrschule Ukena",
+  "link": "https://www.fahrschule-ukena.de/",
+  "note": "Bietet unter anderem Klasse B, BF17 und B197 an. Gesamtkosten und aktuelle Kursplätze direkt erfragen."
+},
+{
+  "id": "2027-01-02|Studienstart|Universität Jena · MINT-Schnupperangebote",
+  "category": "Studienstart",
+  "city": "Jena",
+  "title": "Universität Jena · MINT-Schnupperangebote",
+  "link": "https://www.mint.uni-jena.de/50/schnupperangebote-mint-studienfaecher-kennenlernen",
+  "note": "Übersicht zum Kennenlernen von MINT-Fächern. Termine, Anmeldung und Zielgruppen auf den jeweiligen Angebotsseiten prüfen."
+},
+{
+  "id": "2027-01-02|Vorteile|Kulturticket für Studierende der Uni Jena",
+  "category": "Vorteile",
+  "city": "Jena",
+  "title": "Kulturticket für Studierende der Uni Jena",
+  "link": "https://www.uni-jena.de/2890/thoska-studierendenausweis",
+  "note": "Die Universität nennt das Kulturticket als thoska-Funktion für Theaterhaus, Philharmonie und städtische Museen. Teilnahmebedingungen und mögliche Ausnahmen vor dem Besuch prüfen.",
+  "topic": "Kultur",
+  "kind": "Studierendenvorteil"
+},
+{
+  "id": "2027-01-02|Aktivitäten|Botanischer Garten Jena",
+  "category": "Aktivitäten",
+  "city": "Jena",
+  "title": "Botanischer Garten Jena",
+  "link": "https://www.botanischergarten.uni-jena.de/",
+  "note": "Universitätsgarten mit Freiland und Gewächshäusern. Öffnungszeiten, Eintritt und mögliche Schließtage vor dem Besuch prüfen.",
+  "activity": "Kultur"
+},
+{
+  "id": "2027-01-02|ÖPNV & Pendeln|VMT · Deutschlandsemesterticket",
+  "category": "ÖPNV & Pendeln",
+  "city": "Jena",
+  "title": "VMT · Deutschlandsemesterticket",
+  "link": "https://www.vmt-thueringen.de/tickets-abos/abonnements/deutschlandsemesterticket/",
+  "note": "Der VMT führt Universität Jena und Ernst-Abbe-Hochschule Jena als teilnehmende Hochschulen. Abruf und Bedingungen bei VMT und Hochschule prüfen."
+},
+{
+  "id": "2027-01-02|Reiseideen|Klassisches Weimar ab Jena",
+  "category": "Reiseideen",
+  "city": "Jena",
+  "title": "Klassisches Weimar ab Jena",
+  "link": "https://www.weimar.de/tourismus/stadtfuehrungen/oeffentliche-fuehrungen/altstadtfuehrung-klassisches-weimar/",
+  "note": "Tagesausflug mit Bahn und Spaziergang. Fahrplan und Eintritt separat prüfen; Budget ist ein Planungsziel.",
+  "segment": "Tagesausflug",
+  "tripCap": 40,
+  "plan": [
+    "Hin- und Rückfahrt von Jena-Göschwitz nach Weimar im aktuellen Fahrplan prüfen.",
+    "Vom Bahnhof zur Altstadt und zum Goethe-Schiller-Denkmal gehen; auf Wunsch eine Führung buchen.",
+    "Im Park an der Ilm spazieren und zur zuvor geprüften Rückfahrt aufbrechen."
+  ]
+},
+{
+  "id": "2027-01-02|Unterkünfte|DJH Jugendherberge Aachen",
+  "category": "Unterkünfte",
+  "city": "Aachen",
+  "title": "DJH Jugendherberge Aachen",
+  "link": "https://www.jugendherberge.de/jugendherbergen/aachen/",
+  "note": "Jugendherberge in Aachen. Mitgliedschaftsbedingungen, Gesamtpreis und freie Zimmer direkt beim DJH prüfen.",
+  "segment": "Hostel"
+},
+{
+  "id": "2027-01-02|Studium|Universität Jena · Germanistik (B.A.)",
+  "category": "Studium",
+  "city": "Jena",
+  "title": "Universität Jena · Germanistik (B.A.)",
+  "link": "https://www.uni-jena.de/6545/b-a-kf-germanistik",
+  "note": "Geisteswissenschaftliches Kernfach zu deutscher Sprache und Literatur. Fächerkombination und Zugangsvoraussetzungen beim Studiengang prüfen.",
+  "topic": "Germanistik",
+  "field": "kultur"
+},
+{
+  "id": "2027-01-02|Ausbildung|Bundesagentur für Arbeit · Fachangestellte für Arbeitsmarktdienstleistungen",
+  "category": "Ausbildung",
+  "city": "Überregional",
+  "title": "Bundesagentur für Arbeit · Fachangestellte für Arbeitsmarktdienstleistungen",
+  "link": "https://www.arbeitsagentur.de/bakarriere/ausbildung/arbeitsmarktdienstleistungen",
+  "note": "Duale Ausbildung im öffentlichen Dienst mit Beratung und Verwaltung. Ausschreibungen und Bewerbungsfristen bei der BA prüfen."
+}
 ];
 const campusNeueFotos={
 
@@ -5004,5 +5143,11 @@ Object.assign(campusNeueFotos, {
 "DJH Jugendherberge Hamburg Stintfang":{"url":"https://upload.wikimedia.org/wikipedia/commons/c/c8/Hamburg_Jugendherberge_Stintfang_Terrasse.jpg","source":"https://commons.wikimedia.org/wiki/File:Hamburg_Jugendherberge_Stintfang_Terrasse.jpg","credit":"Roland.h.bueb · Wikimedia Commons · CC BY 3.0","place":true,"license":"CC BY 3.0"},
 "Xiaomi 15T":{"url":"https://gzhls.at/pix/d3/8b/d38b2cb0fa1b2dc4-n.webp","source":"https://geizhals.de/xiaomi-15t-256gb-schwarz-a3600210.html","credit":"Modellreihe · Geizhals","place":false},
 "Sony WH-1000XM6":{"url":"https://gzhls.at/pix/c0/3b/c03b6e89a8cdd595-s.webp","source":"https://geizhals.de/sony-wh-1000xm6-v199188.html","credit":"Modellreihe · Geizhals","place":false},
-"Hamburger Kunsthalle · Erster Donnerstag":{"url":"https://upload.wikimedia.org/wikipedia/commons/2/29/Hamburger_Kunsthalle-.jpg","source":"https://commons.wikimedia.org/wiki/File:Hamburger_Kunsthalle-.jpg","credit":"Yair-haklai · Wikimedia Commons · CC BY-SA 4.0","place":true,"license":"CC BY-SA 4.0"}
+"Hamburger Kunsthalle · Erster Donnerstag":{"url":"https://upload.wikimedia.org/wikipedia/commons/2/29/Hamburger_Kunsthalle-.jpg","source":"https://commons.wikimedia.org/wiki/File:Hamburger_Kunsthalle-.jpg","credit":"Yair-haklai · Wikimedia Commons · CC BY-SA 4.0","place":true,"license":"CC BY-SA 4.0"},
+"Xiaomi Redmi Note 14 Pro 5G":{"url":"https://gzhls.at/pix/1a/5f/1a5f74648a01c94d-m.webp","source":"https://geizhals.de/xiaomi-redmi-note-14-pro-5g-256gb-midnight-black-a3380547.html","credit":"Modellreihe · Geizhals","place":false},
+"Lenovo Tab M11":{"url":"https://gzhls.at/pix/9f/6e/9f6e503f1c98375e-n.webp","source":"https://geizhals.de/lenovo-tab-m11-tb330fu-zada0317es-a3495128.html","credit":"Modellreihe · Geizhals","place":false},
+"Sony WH-CH720N":{"url":"https://gzhls.at/pix/ef/db/efdb31f3b734415e-m.webp","source":"https://geizhals.de/sony-wh-ch720n-schwarz-whch720nb-ce7-a2901739.html","credit":"Modellreihe · Geizhals","place":false},
+"Škoda Karoq":{"url":"https://upload.wikimedia.org/wikipedia/commons/5/54/Skoda%20Karoq.jpg","source":"https://commons.wikimedia.org/wiki/File:Skoda%20Karoq.jpg","credit":"Mike-fiesta · Wikimedia Commons · CC BY-SA 4.0","place":false,"license":"CC BY-SA 4.0"},
+"Botanischer Garten Jena":{"url":"https://upload.wikimedia.org/wikipedia/commons/a/a8/Botanischer%20Garten%20Jena.JPG","source":"https://commons.wikimedia.org/wiki/File:Botanischer%20Garten%20Jena.JPG","credit":"Suslwusl · Wikimedia Commons · CC BY-SA 3.0 DE","place":true,"license":"CC BY-SA 3.0 DE"},
+"Klassisches Weimar ab Jena":{"url":"https://upload.wikimedia.org/wikipedia/commons/5/5b/Goethe-Schiller-Denkmal%20Weimar%201906-0697.jpg","source":"https://commons.wikimedia.org/wiki/File:Goethe-Schiller-Denkmal%20Weimar%201906-0697.jpg","credit":"Henning Sidow · Wikimedia Commons · CC BY-SA 4.0","place":true,"license":"CC BY-SA 4.0"}
 });
